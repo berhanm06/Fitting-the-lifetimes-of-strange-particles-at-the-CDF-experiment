@@ -30,18 +30,21 @@ I have added comments if the code is not made by me but just to reiterate, the c
 
 Everything else is credited to the University of Oxford.
 
-<br/>
+---
 
-*(30/09/26) I've added my report and logbook to this repo but the logbook is especially dense to read since I was dumping most of my code in each section so I'll try and add diagrams and their code later and hopefully then I can remove the logbook and this text...*
-
-<br/>
-
-Some diagrams:
+Some diagrams (and their code):
 
 <img width="412" height="300" alt="image" src="https://github.com/user-attachments/assets/5fe1360f-d377-46c9-b8fd-43b238155c3e" />
 <img width="401" height="303" alt="image" src="https://github.com/user-attachments/assets/5271936f-21a8-4222-a991-6f3146973fbc" />
 
 Using EventDisplay to highlight tracks with a larger transverse momentum (p<sub>T</sub> ≥ 0.75 GeV/c) in red.
+
+```MATLAB
+f = CdfDataFile('cdf.dat');
+ed = EventDisplay(f);
+ed.MinTM = 0.75;
+ed.MinColourTM
+```
 
 <br/>
 
@@ -49,3 +52,10 @@ Using EventDisplay to highlight tracks with a larger transverse momentum (p<sub>
 <img width="392" height="307" alt="image" src="https://github.com/user-attachments/assets/5b005a9b-c7b1-4d60-9766-bb259826ba97" />
 
 Using EventDisplay to highlight tracks with a larger impact parameter (d<sub>0</sub> ≥ 2 cm) in red.
+
+```MATLAB
+f = CdfDataFile('cdf.dat');
+ed = EventDisplay(f);
+ed.MinIP = 2;
+ed.MinColourIP
+```
