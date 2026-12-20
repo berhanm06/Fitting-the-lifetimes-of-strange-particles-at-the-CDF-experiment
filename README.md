@@ -32,3 +32,5 @@ Everything else is credited to the University of Oxford.
 
 
 *(30/09/26) I've added my report and logbook to this repo but the logbook is especially dense to read since I was dumping most of my code in each section so I'll try and add diagrams and their code later and hopefully then I can remove the logbook and this text...*
+
+<img width="823" height="600" alt="image" src="https://github.com/user-attachments/assets/5fe1360f-d377-46c9-b8fd-43b238155c3e" />
